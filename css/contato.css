@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css'); 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+    body {
+    background-color: #E3E3E3;
+}  
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* Estilo do header*/
+
+header {
+    width: 100%;
+    padding: 40px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+       transition: .5s;
+}
+
+header .interface{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo img{
+    max-width: 40px;
+}
+
+/*Estilo menu dinâmico*/
+
+header .logo img.logo-preta{
+    display: none;
+}
+
+header.rolar{
+    background-color: #ffffff;
+    padding: 20px 0;
+}
+
+header.rolar .menu-desktop nav ul li a{
+    color: black;
+}
+
+header.rolar .btn-contato button{
+    color: black;
+    border: 1px solid black;
+}
+
+header.rolar .btn-contato button:hover{
+    background-color: black;
+    color: white;
+}
+
+header.rolar .logo .logo-branca{
+    display: none;
+}
+
+header.rolar .logo .logo-preta{
+    display: block;
+}
+
+/*------------*/
+
+header .menu-desktop nav ul{
+    list-style-type: none;
+}
+
+header .menu-desktop nav ul li{
+    display: inline-block;
+    margin: 0 40px;
+}
+
+header .menu-desktop nav ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 16px;
+    display: inline-block;
+    transition: all 0.2s;
+}
+
+.menu-desktop nav a:hover{
+    transform: scale(1.05);
+}
+
+header .btn-contato button{
+        width: 140px;
+    height: 50px;
+}
+
+header .btn-contato button, .hero-site button{
+    font-size: 18px;
+    background-color: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+header .btn-contato button:hover, .hero-site button:hover{
+    background-color: #ffffff;
+    color: black;
+}
+
+/*Estilo contato*/
+
+.hero-site {
+  background: url("../imagens/fundo-destino.jpeg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 20px;
+  min-height: 100vh;
+   padding-top: 140px; 
+}
+
+.contact {
+  background: rgba(255, 255, 255, 0.137);
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+}
+
+.contact h2 {
+  background-color: #fff;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  font-size: 3em;
+  font-weight: 700;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form .input-field {
+  position: relative;
+  margin: 15px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Estilo base dos labels e campos */
+.contact-form label {
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+/* Foco com efeito */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #002c77;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 44, 119, 0.3);
+}
+
+/* Campos com label flutuante */
+.input-field input {
+  height: 50px;
+  border: 2px solid #fff;
+  background: transparent;
+  color: #fff;
+  font-size: 18px;
+  padding: 0 15px;
+  outline: none;
+}
+
+.input-field label {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  color: #fff;
+  font-size: 19px;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+/* Efeito de foco e preenchimento */
+.input-field input:focus,
+.input-field input:valid {
+  border: 2px solid #18ffff;
+}
+
+.input-field input:focus ~ label,
+.input-field input:valid ~ label {
+  top: 0;
+  left: 15px;
+  font-size: 16px;
+  color: #000;
+  padding: 0 5px;
+  border-radius: 3px;
+  background: #18ffff;
+}
+
+
+
+ /*Estilo Footer*/
+
+ footer {
+    background-color: black;
+    width: 100%;
+    text-align: center ;
+    padding: 30px 0;
+ }
+
+footer .top-footer button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 24px;
+    margin: 0 10px;
+    transition: all 0.5s;
+ }
+
+ footer .top-footer button:hover{
+    background-color: #ffffff;
+    color: #000;
+ }
+
+footer .middle-footer{
+    margin: 20px 0;
+}
+
+footer .middle-footer a{
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+footer .bottom-footer{
+    border-top: 1px solid #ffffff;
+}
+
+footer .bottom-footer p{
+    color: #ffffff;
+    margin-top: 12px;
+}

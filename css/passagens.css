@@ -1,0 +1,414 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css'); 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+    body {
+    background-color: #E3E3E3;
+}  
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* Estilo do header*/
+
+header {
+    width: 100%;
+    padding: 40px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    transition: .5s;
+}
+
+header .interface{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo img{
+    max-width: 40px;
+}
+
+/*Estilo menu dinâmico*/
+
+header .logo img.logo-preta{
+    display: none;
+}
+
+header.rolar{
+    background-color: #ffffff;
+    padding: 20px 0;
+}
+
+header.rolar .menu-desktop nav ul li a{
+    color: black;
+}
+
+header.rolar .btn-contato button{
+    color: black;
+    border: 1px solid black;
+}
+
+header.rolar .btn-contato button:hover{
+    background-color: black;
+    color: white;
+}
+
+header.rolar .logo .logo-branca{
+    display: none;
+}
+
+header.rolar .logo .logo-preta{
+    display: block;
+}
+
+/*------------*/
+
+header .menu-desktop nav ul{
+    list-style-type: none;
+}
+
+header .menu-desktop nav ul li{
+    display: inline-block;
+    margin: 0 40px;
+}
+
+header .menu-desktop nav ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 16px;
+    display: inline-block;
+    transition: all 0.2s;
+}
+
+.menu-desktop nav a:hover{
+    transform: scale(1.05);
+}
+
+header .btn-contato button{
+        width: 140px;
+    height: 50px;
+}
+
+header .btn-contato button, .hero-site button{
+    font-size: 18px;
+    background-color: transparent;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+header .btn-contato button:hover, .hero-site button:hover{
+    background-color: #ffffff;
+    color: black;
+}
+
+/* Menu dinânico  */
+
+header .logo img.logo-preta{
+    display: none;
+}
+
+header.rolar{
+    background-color: #ffffff;
+    padding: 20px 0;
+          border-bottom: 4px solid #00000061;
+}
+
+header.rolar .menu-desktop nav ul li a{
+    color: black;
+}
+
+header.rolar .btn-contato button{
+    color: black;
+    border: 1px solid black;
+}
+
+header.rolar .btn-contato button:hover{
+    background-color: black;
+    color: white;
+}
+
+header.rolar .logo .logo-branca{
+    display: none;
+}
+
+header.rolar .logo .logo-preta{
+    display: block;
+}
+
+/*estilo hero*/
+
+section.hero-site{
+    height: 98vh;
+    background-image: url(../imagens/img-lua.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-site .interface{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+    justify-content: start;
+}
+
+.hero-site .txt-hero h1 {
+    font-size: 4em;
+    line-height: 70px;
+    font-weight: 200;
+}
+
+.hero-site .txt-hero h1 span{
+    display: block;
+    font-weight: 700;
+}
+
+.hero-site .txt-hero p {
+    font-size: 20px;
+    font-weight: 300;
+    margin: 20px 0;
+}
+
+.hero-site .txt-hero p span {
+    display: block;
+    font-weight: 600;
+}
+
+.hero-site button{
+    width: 220px;
+    height: 60px;
+    font-size: 20px;
+}
+
+/* Estilo seção vantagens */
+
+/* ===== Seção de Passagens ===== */
+
+/* ===== SEÇÃO DE PASSAGENS ===== */
+section.passagens {
+  padding: 100px 0;
+  background-image: url(../imagens/img-passagens.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+}
+
+/* ===== OVERLAY ===== */
+.passagens > .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #000000d5;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* ===== CONTEÚDO INTERNO ===== */
+.passagens > .interface {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  text-align: center;
+  z-index: 2;
+}
+
+/* ===== TÍTULO ===== */
+.passagens > .interface h3 {
+  font-size: 3em;
+  line-height: 50px;
+  font-weight: 200;
+}
+
+.passagens > .interface span {
+  display: block;
+  font-weight: 700;
+}
+
+/* ===== BOTÃO PRINCIPAL ===== */
+.passagens > .interface button {
+  margin-top: 20px;
+  width: 100%;
+  height: 50px;
+  font-size: 18px;
+  background-color: transparent;
+  border: 1px solid #000;
+  color: #000;
+  transition: 0.5s;
+}
+
+.passagens > .interface button:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+/* ===== FORMULÁRIO DE PASSAGENS ===== */
+.passagens .interface {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.passagens .titulo-secao {
+  font-size: 2.5em;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.form-passagens {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  width: 100%;
+  max-width: 550px;
+  z-index: 2;
+}
+
+.form-passagens .campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-passagens label {
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.form-passagens select,
+.form-passagens input[type="date"] {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-passagens select:focus,
+.form-passagens input[type="date"]:focus {
+  border-color: #000;
+}
+
+.tipo-passagem .radios {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.tipo-passagem label {
+  font-weight: 400;
+  cursor: pointer;
+}
+
+/* ===== BOTÃO ENVIAR ===== */
+.btn-enviar {
+  width: 100%;
+  background-color: transparent;
+  color: black;
+  border: 2px solid black;
+  padding: 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.4s ease;
+}
+
+.btn-enviar:hover {
+  background-color: black;
+  color: white;
+  transform: scale(1.03);
+}
+
+/* ===== RESUMO ===== */
+.resumo {
+  margin-top: 30px;
+  background-color: #e3ffe3;
+  border-radius: 10px;
+  padding: 20px;
+  width: 100%;
+  max-width: 550px;
+  display: none;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.resumo h4 {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.resumo p {
+  margin: 5px 0;
+  font-weight: 400;
+}
+
+
+
+ /*Estilo Footer*/
+
+ footer {
+    background-color: black;
+    width: 100%;
+    text-align: center ;
+    padding: 30px 0;
+ }
+
+footer .top-footer button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 24px;
+    margin: 0 10px;
+    transition: all 0.5s;
+ }
+
+ footer .top-footer button:hover{
+    background-color: #ffffff;
+    color: #000;
+ }
+
+footer .middle-footer{
+    margin: 20px 0;
+}
+
+footer .middle-footer a{
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+footer .bottom-footer{
+    border-top: 1px solid #ffffff;
+}
+
+footer .bottom-footer p{
+    color: #ffffff;
+    margin-top: 12px;
+}
