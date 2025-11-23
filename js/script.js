@@ -2,31 +2,47 @@ let navBar = document.querySelector('#header');
 
 document.addEventListener("scroll", () => {
   let scrollTop = window.scrollY;
-     if(scrollTop > 0){
-         navBar.classList.add('rolar');
-     } else {
-         navBar.classList.remove('rolar');
-     }
+  if (scrollTop > 0) {
+    navBar.classList.add('rolar');
+  } else {
+    navBar.classList.remove('rolar');
+  }
 });
 
-    function scrollToSection() {
-      document.getElementById('#vantagens').scrollIntoView({ behavior: 'smooth' });
-    }
+
+function scrollToSection() {
+  document.getElementById('vantagens').scrollIntoView({ behavior: 'smooth' });
+}
 
 
-//Seção Passagens
+const hamburguer = document.querySelector('.hamburguer');
+const menuMobile = document.querySelector('.menu-mobile');
+const menuOverlay = document.querySelector('.menu-overlay');
 
-  const form = document.getElementById('formPassagem');
+hamburguer.addEventListener('click', () => {
+  menuMobile.classList.toggle('abrir');
+  menuOverlay.classList.toggle('mostrar');
+});
+
+menuOverlay.addEventListener('click', () => {
+  menuMobile.classList.remove('abrir');
+  menuOverlay.classList.remove('mostrar');
+});
+
+
+const form = document.getElementById('formPassagem');
 const tipoRadios = document.getElementsByName('tipo');
 const campoVolta = document.getElementById('campoVolta');
 const resumo = document.getElementById('resumo');
 
+// Mostrar/esconder data de volta
 tipoRadios.forEach(radio => {
   radio.addEventListener('change', () => {
     campoVolta.style.display = radio.value === 'ida-volta' ? 'flex' : 'none';
   });
 });
 
+// Resumo
 form.addEventListener('submit', (e) => {
   e.preventDefault();
 
